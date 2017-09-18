@@ -1,5 +1,5 @@
-# Welcome to the flask_app_package_boilerplate wiki!
+## Welcome to the flask_app_package_boilerplate wiki!
 
-## Index
+### Index
 
 * [Install](https://github.com/jqn/flask_app_package_boilerplate/wiki/Basic-Install) 
