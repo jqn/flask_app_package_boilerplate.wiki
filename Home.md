@@ -2,4 +2,4 @@
 
 ### Index
 
-* [Install](https://github.com/jqn/flask_app_package_boilerplate/wiki/Basic-Install) 
+* [Basic Install](https://github.com/jqn/flask_app_package_boilerplate/wiki/Basic-Install) 
